@@ -1,0 +1,5 @@
+overtime,tenure_group,employees,leavers,attrition_rate_pct
+No,Early tenure (0-1 yrs),146,37,25.34
+No,Tenure 2+ yrs,908,73,8.04
+Yes,Early tenure (0-1 yrs),69,38,55.07
+Yes,Tenure 2+ yrs,347,89,25.65

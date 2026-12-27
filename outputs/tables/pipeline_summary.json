@@ -1,0 +1,104 @@
+{
+  "raw_file": "emp_attrition.csv",
+  "kpi_overall": {
+    "employees": 1470.0,
+    "leavers": 237.0,
+    "active_employees": 1233.0,
+    "attrition_rate_pct": 16.12,
+    "leaver_monthly_income": 1134541.0,
+    "avg_monthly_income_leavers": 4787.09,
+    "avg_monthly_income_active": 6832.74,
+    "overtime_employees": 416.0,
+    "overtime_share_pct": 28.3
+  },
+  "dq": {
+    "Row count": 1470,
+    "Distinct EmployeeNumber": 1470,
+    "Duplicate EmployeeNumber": 0,
+    "Rows with any blank field": 0,
+    "Attrition outside Yes/No": 0,
+    "Constant column EmployeeCount": 1,
+    "Constant column Over18": 1,
+    "Constant column StandardHours": 1,
+    "YearsAtCompany > TotalWorkingYears": 0,
+    "YearsInCurrentRole > YearsAtCompany": 0,
+    "YearsSinceLastPromotion > YearsAtCompany": 0,
+    "YearsWithCurrManager > YearsAtCompany": 0,
+    "Age outside 18-60": 0,
+    "MonthlyIncome <= 0": 0,
+    "Satisfaction scores outside 1-4": 0
+  },
+  "risk_tiers": [
+    {
+      "risk_tier": "Low (0-1)",
+      "risk_tier_order": 1,
+      "employees": 439,
+      "leavers": 23,
+      "active_employees": 416,
+      "attrition_rate_pct": 5.24,
+      "share_of_leavers_pct": 9.7,
+      "active_monthly_income": 3294673,
+      "avg_monthly_income_active": 7919.89
+    },
+    {
+      "risk_tier": "Medium (2-3)",
+      "risk_tier_order": 2,
+      "employees": 618,
+      "leavers": 54,
+      "active_employees": 564,
+      "attrition_rate_pct": 8.74,
+      "share_of_leavers_pct": 22.78,
+      "active_monthly_income": 3833603,
+      "avg_monthly_income_active": 6797.17
+    },
+    {
+      "risk_tier": "High (4+)",
+      "risk_tier_order": 3,
+      "employees": 413,
+      "leavers": 160,
+      "active_employees": 253,
+      "attrition_rate_pct": 38.74,
+      "share_of_leavers_pct": 67.51,
+      "active_monthly_income": 1296492,
+      "avg_monthly_income_active": 5124.47
+    }
+  ],
+  "business_case_inputs": {
+    "active_high_tier_employees": 253.0,
+    "high_tier_employees": 413.0,
+    "high_tier_leavers": 160.0,
+    "high_tier_attrition_rate": 0.387409,
+    "expected_leavers_if_rate_repeats": 98.01,
+    "active_high_tier_monthly_income": 1296492.0,
+    "avg_monthly_income_active_high_tier": 5124.47
+  },
+  "business_case_scenarios": [
+    {
+      "scenario": "Low",
+      "replacement_cost_months_of_income": 6,
+      "retention_effectiveness": 0.1,
+      "expected_leavers": 98.01,
+      "leavers_retained": 9.8,
+      "replacement_cost_per_leaver": 30746.85,
+      "gross_avoided_cost": 301363.76
+    },
+    {
+      "scenario": "Base",
+      "replacement_cost_months_of_income": 9,
+      "retention_effectiveness": 0.2,
+      "expected_leavers": 98.01,
+      "leavers_retained": 19.6,
+      "replacement_cost_per_leaver": 46120.27,
+      "gross_avoided_cost": 904091.27
+    },
+    {
+      "scenario": "High",
+      "replacement_cost_months_of_income": 12,
+      "retention_effectiveness": 0.3,
+      "expected_leavers": 98.01,
+      "leavers_retained": 29.4,
+      "replacement_cost_per_leaver": 61493.69,
+      "gross_avoided_cost": 1808182.55
+    }
+  ]
+}

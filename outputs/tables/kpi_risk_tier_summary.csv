@@ -1,0 +1,4 @@
+risk_tier,risk_tier_order,employees,leavers,active_employees,attrition_rate_pct,share_of_leavers_pct,active_monthly_income,avg_monthly_income_active
+Low (0-1),1,439,23,416,5.24,9.7,3294673,7919.89
+Medium (2-3),2,618,54,564,8.74,22.78,3833603,6797.17
+High (4+),3,413,160,253,38.74,67.51,1296492,5124.47

@@ -1,0 +1,51 @@
+dimension,segment,segment_order,employees,leavers,attrition_rate_pct,attrition_index_vs_overall,share_of_leavers_pct,leaver_monthly_income
+AgeBand,18-25,1,123,44,35.77,2.22,18.57,113330
+AgeBand,26-35,2,606,116,19.14,1.19,48.95,484266
+AgeBand,36-45,3,468,43,9.19,0.57,18.14,258057
+AgeBand,46+,4,273,34,12.45,0.77,14.35,278888
+BusinessTravel,Non-Travel,1,150,12,8.0,0.5,5.06,62889
+BusinessTravel,Travel_Frequently,1,277,69,24.91,1.55,29.11,295419
+BusinessTravel,Travel_Rarely,1,1043,156,14.96,0.93,65.82,776233
+Department,Human Resources,1,63,12,19.05,1.18,5.06,44589
+Department,Research & Development,1,961,133,13.84,0.86,56.12,546374
+Department,Sales,1,446,92,20.63,1.28,38.82,543578
+EnvironmentSatisfaction,Score 1,1,284,72,25.35,1.57,30.38,373430
+EnvironmentSatisfaction,Score 2,2,287,43,14.98,0.93,18.14,227191
+EnvironmentSatisfaction,Score 3,3,453,62,13.69,0.85,26.16,257730
+EnvironmentSatisfaction,Score 4,4,446,60,13.45,0.83,25.32,276190
+JobLevel,Level 1,1,543,143,26.34,1.63,60.34,371532
+JobLevel,Level 2,2,534,52,9.74,0.6,21.94,299509
+JobLevel,Level 3,3,218,32,14.68,0.91,13.5,300429
+JobLevel,Level 4,4,106,5,4.72,0.29,2.11,65752
+JobLevel,Level 5,5,69,5,7.25,0.45,2.11,97319
+JobRole,Healthcare Representative,1,131,9,6.87,0.43,3.8,76934
+JobRole,Human Resources,1,52,12,23.08,1.43,5.06,44589
+JobRole,Laboratory Technician,1,259,62,23.94,1.48,26.16,180994
+JobRole,Manager,1,102,5,4.9,0.3,2.11,83987
+JobRole,Manufacturing Director,1,145,10,6.9,0.43,4.22,73655
+JobRole,Research Director,1,80,2,2.5,0.16,0.84,38791
+JobRole,Research Scientist,1,292,47,16.1,1.0,19.83,130682
+JobRole,Sales Executive,1,326,57,17.48,1.08,24.05,426873
+JobRole,Sales Representative,1,83,33,39.76,2.47,13.92,78036
+JobSatisfaction,Score 1,1,289,66,22.84,1.42,27.85,313685
+JobSatisfaction,Score 2,2,280,46,16.43,1.02,19.41,228287
+JobSatisfaction,Score 3,3,442,73,16.52,1.02,30.8,335507
+JobSatisfaction,Score 4,4,459,52,11.33,0.7,21.94,257062
+MaritalStatus,Divorced,1,327,33,10.09,0.63,13.92,140108
+MaritalStatus,Married,1,673,84,12.48,0.77,35.44,466941
+MaritalStatus,Single,1,470,120,25.53,1.58,50.63,527492
+OverTime,No,1,1054,110,10.44,0.65,46.41,538925
+OverTime,Yes,1,416,127,30.53,1.89,53.59,595616
+StockOptionLevel,Level 0,0,631,154,24.41,1.51,64.98,718275
+StockOptionLevel,Level 1,1,596,56,9.4,0.58,23.63,275221
+StockOptionLevel,Level 2,2,158,12,7.59,0.47,5.06,61761
+StockOptionLevel,Level 3,3,85,15,17.65,1.09,6.33,79284
+TenureBand,0-1,1,215,75,34.88,2.16,31.65,235708
+TenureBand,2-3,2,255,47,18.43,1.14,19.83,187112
+TenureBand,4-5,3,306,40,13.07,0.81,16.88,176846
+TenureBand,6-10,4,448,55,12.28,0.76,23.21,308487
+TenureBand,11+,5,246,20,8.13,0.5,8.44,226388
+WorkLifeBalance,Score 1,1,80,25,31.25,1.94,10.55,103589
+WorkLifeBalance,Score 2,2,344,58,16.86,1.05,24.47,285827
+WorkLifeBalance,Score 3,3,893,127,14.22,0.88,53.59,637795
+WorkLifeBalance,Score 4,4,153,27,17.65,1.09,11.39,107330
